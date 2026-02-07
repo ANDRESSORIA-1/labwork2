@@ -1,0 +1,158 @@
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-image: url(https://img.freepik.com/premium-photo/mexican-party-background-illustration-ai-generativexa_115919-10147.jpg?w=2000);
+   background-repeat: no-repeat;
+}
+
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(to bottom, rgba(255,255,255,0.85), rgba(255,255,255,0.95)),
+        url("cultural-bg.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content .intro {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.hero .title {
+    font-family: "Playfair Display", serif;
+    font-size: 64px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.hero .subtitle {
+    font-size: 24px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.hero .event-info p {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.hero .rsvp {
+    font-size: 16px;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+.nav {
+    background: #1f3c88;
+    display: flex;
+    justify-content: center;
+    padding: 12px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+    font-size: 16px;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 20px;
+}
+
+.card img {
+    width: 220px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    background: #1f3c88;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #162447;
+}
+
+
+footer {
+    background: #1f3c88;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
